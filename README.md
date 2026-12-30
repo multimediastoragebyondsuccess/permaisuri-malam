@@ -19,6 +19,8 @@ Game memandu waktu malam di Bandar Sri Permaisuri, Kuala Lumpur, dibuat dengan t
 | Tab | Peta |
 | T, Q/E | Gear manual |
 
+Di telefon: gelongsor stereng di sebelah kiri untuk belok, butang Minyak, Brek, Drift dan Nitro di sebelah kanan.
+
 ## Kredit
 
 - **Data jalan dan bangunan:** © penyumbang [OpenStreetMap](https://www.openstreetmap.org/copyright), lesen ODbL.

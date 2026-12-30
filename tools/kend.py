@@ -202,7 +202,7 @@ for nm, p in parts.items():
     if len(p['p']) < 65536: p['i'] = p['i'].astype('<u2'); e['s'] = 1
     for a in 'pncmui': blob += b'\0' * (-len(blob) % 4); e['off'][a] = len(blob); blob += p[a].tobytes()
     head['parts'][nm] = e
-js = json.dumps(head, separators=(',', ':')).encode(); js += b' ' * (-len(js) % 4); open(out + '.bin', 'wb').write(struct.pack('<I', len(js)) + js + blob)
+js = json.dumps(head, separators=(',', ':')).encode(); js += b' ' * (-len(js) % 4); open(out + '.bin', 'wb').write(__import__('gzip').compress(struct.pack('<I', len(js)) + js + blob, 9, mtime=0))
 if imgs:
     z = C.get('tex', 512); strip = bpy.data.images.new('s', z, z * len(imgs), alpha=bool(C.get('alpha'))); A = np.ones((z * len(imgs), z, 4), 'f4')
     if C.get('texsub'): imgs[0] = bpy.data.images.load(os.path.abspath(C['texsub']))
