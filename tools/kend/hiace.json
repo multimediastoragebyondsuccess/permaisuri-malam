@@ -1,0 +1,59 @@
+{
+"yaw": 180,
+"len": 4.7,
+"wheel": "wheel",
+"parked": 1,
+"mats": [
+[
+"third_brake|brake_light|tail_light_glass$",
+"tail"
+],
+[
+"glass_white|reverse",
+"reverse"
+],
+[
+"indicator",
+"ind"
+],
+[
+"headlight",
+"head"
+],
+[
+"\\|glass",
+"drop"
+],
+[
+"\\|window",
+"glass"
+],
+[
+"\\|base",
+"paint"
+],
+[
+"chrome",
+"chrome"
+],
+[
+"hubcaps",
+"alloy"
+],
+[
+"rubber",
+"rubber"
+],
+[
+"secondary|bottom_black|\\|wheel",
+"black"
+]
+],
+"pf": [
+0.52
+],
+"pr": [
+0.78
+],
+"smooth": 50
+}

@@ -1,0 +1,46 @@
+{
+"yaw": 180,
+"len": 4.68,
+"wheel": "tire|rim|spokes|screws|Cylinder0|logo(00[1789])_light|disc|brake|caliper",
+"parked": 1,
+"mats": [
+[
+"Material_85$",
+"drop"
+],
+[
+"rea_light_glass",
+"drop"
+],
+[
+"rear_light",
+"tail"
+],
+[
+"front_light",
+"head"
+],
+[
+"Carpaint_Flakes",
+"paint"
+],
+[
+"Rubber",
+"rubber"
+],
+[
+"Onyx",
+"black"
+],
+[
+"Glass",
+"glass"
+]
+],
+"pf": [
+0.42
+],
+"pr": [
+0.78
+]
+}

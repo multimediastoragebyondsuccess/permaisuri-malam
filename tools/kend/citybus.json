@@ -1,0 +1,17 @@
+{
+"yaw": 90,
+"len": 11.9,
+"alpha": 1,
+"texsub": "model_asal/citybus/livery.png",
+"tex": 1024,
+"drop": "Interior",
+"wheel": "Wheels",
+"wgap": 1.2,
+"cull": 0,
+"pf": [
+0.5
+],
+"pr": [
+0.5
+]
+}

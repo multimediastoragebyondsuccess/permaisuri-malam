@@ -1,0 +1,10 @@
+# fail asal Sketchfab: terlalu besar dan bukan untuk diedar semula
+model_asal/
+# dua bas ini guna lesen Sketchfab Free Standard, jadi failnya tidak dikongsi; game guna model bas ringkas sebagai ganti
+kend/coach.*
+kend/citybus.*
+# gambar rujukan dan output ujian
+ref/
+undefined/
+node_modules/
+*.log

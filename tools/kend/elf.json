@@ -1,0 +1,63 @@
+{
+"yaw": 180,
+"len": 7.66,
+"remap": [
+[
+-0.8,
+-0.3
+],
+[
+1.9,
+1.4
+]
+],
+"wheel": "^Meshpart([1-9]|1[0-2])_",
+"mats": [
+[
+"^Meshpart(1|4|8|11)_",
+"alloy"
+],
+[
+"Meshpart78_",
+"drop"
+],
+[
+"Meshpart80_",
+"head"
+],
+[
+"Meshpart(70|17)Mtl",
+"glass"
+],
+[
+"Paint(5|1)Mtl",
+"paint"
+],
+[
+"Paint6Mtl",
+"paint"
+],
+[
+"Meshpart79Mtl|Meshpart83Mtl|Meshpart32_",
+"ind"
+],
+[
+"Meshpart(31|34|40)_",
+"tail"
+],
+[
+"Meshpart(2|3|1|61|49|13)Mtl",
+"black"
+],
+[
+"Meshpart(30|37)Mtl|LMirrorGlass",
+"grey"
+]
+],
+"pf": [
+0.58
+],
+"pr": [
+0.62
+]
+}

@@ -1,0 +1,58 @@
+{
+"yaw": 180,
+"len": 4.33,
+"parked": 1,
+"wheel": "Object_(2[4-9]|3\\d|4[0-6])\\|",
+"mats": [
+[
+"BODY",
+"paint"
+],
+[
+"CLEAR_GLASS",
+"drop"
+],
+[
+"WINDOW|DARK_GLASS",
+"glass"
+],
+[
+"RED_GLASS",
+"tail"
+],
+[
+"CHROME",
+"chrome"
+],
+[
+"RIMS_GOLD|DARK_SILVER",
+"grey"
+],
+[
+"RIMS$",
+"alloy"
+],
+[
+"TYRE",
+"rubber"
+],
+[
+"BLACK_GLOSS",
+"black"
+],
+[
+"PLASTIC",
+"black"
+],
+[
+"auto",
+"drop"
+]
+],
+"pf": [
+0.55
+],
+"pr": [
+0.95
+]
+}

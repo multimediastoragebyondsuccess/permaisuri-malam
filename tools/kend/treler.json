@@ -1,0 +1,30 @@
+{
+"yaw": 180,
+"len": 5.89,
+"pick": "ob<=820",
+"wx": "(ob>=569)&(ob<=814)",
+"mats": [
+[
+"Color_M08|M_0136|Color_D01_1$",
+"paint"
+],
+[
+"material_22",
+"glass"
+],
+[
+"Color_A0",
+"tail"
+],
+[
+"Color_000$|Color_00[1234]$|M_96|material_17",
+"grey"
+]
+],
+"pf": [
+0.6
+],
+"pr": [
+0.8
+]
+}

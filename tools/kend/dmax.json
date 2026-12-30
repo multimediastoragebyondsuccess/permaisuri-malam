@@ -1,0 +1,60 @@
+{
+"yaw": 180,
+"len": 5.28,
+"parked": 1,
+"wheel": "Tires|_Rims|Brake(Pads|Rotors)|Calipers",
+"mats": [
+[
+"edge_color|\\|material$|Glass",
+"drop"
+],
+[
+"Valencia",
+"paint"
+],
+[
+"Windows$",
+"glass"
+],
+[
+"BrakeLights|BrakeLightsBase$",
+"tail"
+],
+[
+"DRLsSignal|SignalLights",
+"ind"
+],
+[
+"DRLs|HeadLightsBase1",
+"head"
+],
+[
+"Rims1|ChromeTrims|Mirrors|Default",
+"chrome"
+],
+[
+"Tires",
+"rubber"
+],
+[
+"BlackTrims|Grille|WindowsTrims|UnderCarrier|HeadLightsBase|Rims2",
+"black"
+],
+[
+"Rotors|Calipers",
+"grey"
+]
+],
+"pf": [
+0.62
+],
+"pr": [
+0.95
+],
+"wmin": 0.6,
+"hi": 60000,
+"lo": 8000,
+"seam": 1,
+"smooth": 35,
+"dedupe": 1
+}

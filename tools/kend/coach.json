@@ -1,0 +1,49 @@
+{
+"yaw": 180,
+"len": 14.85,
+"remap": [
+[
+-1.6,
+-1.0
+],
+[
+3.8,
+3.25
+]
+],
+"wheel": "Back_wheels|Front_wheel",
+"hi": 70000,
+"lo": 8000,
+"mats": [
+[
+"glas_clear|Glass_Covers|Ambient|sun_Net|passengers_seat|_Seat|TV_Curtain|driver|SteeringWheel|Floor",
+"drop"
+],
+[
+"GL_Glass|glass_black",
+"glass"
+],
+[
+"Main_Body",
+"paint"
+],
+[
+"Taillight|Plastic_RED|LED_RED",
+"tail"
+],
+[
+"HeadlightLowBeam|Foglight",
+"head"
+],
+[
+"RAL_7047",
+"white"
+]
+],
+"pf": [
+0.62
+],
+"pr": [
+0.75
+]
+}

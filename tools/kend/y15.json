@@ -1,0 +1,79 @@
+{
+"yaw": 0,
+"len": 1.935,
+"bike": 1,
+"smooth": 45,
+"notex": 1,
+"whi": 9000,
+"wlo": 900,
+"hi": 40000,
+"lo": 6000,
+"wgap": 0.5,
+"pivot": [
+0.45,
+0.9
+],
+"wheel": "^(Torus\\.0|Cylinder\\.00[57]_)",
+"fork": "M(r'^(Cube\\.00[34]|Cylinder\\.00[3468]|Plane\\.0(02|06|10|12|17|18)|Cylinder)_|^pCube1_')",
+"reg": [
+[
+"M('lightglass')|M('backlightglass')",
+"drop"
+],
+[
+"M(r'^Plane\\.0(18)_')",
+"head"
+],
+[
+"M(r'^Plane\\.019_')",
+"head"
+],
+[
+"M(r'^Plane\\.020_')",
+"ind"
+],
+[
+"M(r'^Plane\\.02[12]_|^Plane\\.01[45]_')",
+"tail"
+],
+[
+"M('wheel$')",
+"rubber"
+],
+[
+"M(r'^Torus|^Cylinder\\.00[57]')&(Cr>.4)&(Cg<.35)&(Cb<.35)",
+"grey"
+],
+[
+"(Cr>.4)&(Cg<.35)&(Cb<.35)&(y<-.70)&(z<.86)&(ax<.06)",
+"tail"
+],
+[
+"(Cr>.4)&(Cg<.35)&(Cb<.35)",
+"paint"
+],
+[
+"(Cr>.55)&(Cg>.5)&(Cb<.6)&(y>.3)&(z>.6)",
+"head"
+],
+[
+"(Cr>.5)&(Cb>.5)&(Cg<.6)&(y>.2)&(z>.74)",
+"head"
+],
+[
+"(Cr>.5)&(Cb>.5)&(Cg<.6)",
+"ind"
+],
+[
+"(Cr<.16)&(Cg<.16)&(Cb<.16)",
+"black"
+],
+[
+"(Cr>.55)&(Cg>.5)",
+"grey"
+]
+],
+"pr": [
+0.62
+]
+}

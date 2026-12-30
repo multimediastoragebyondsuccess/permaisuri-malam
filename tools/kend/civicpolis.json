@@ -1,0 +1,34 @@
+{
+"yaw": 180,
+"len": 4.68,
+"tex": 1024,
+"wheel": "tyre",
+"mats": [
+[
+"frontLight_glass",
+"drop"
+],
+[
+"frontLight_chrome",
+"head"
+],
+[
+"siren",
+"beacon"
+],
+[
+"mirrors",
+"glass"
+],
+[
+"antenna|seats|rearMirror",
+"drop"
+]
+],
+"pf": [
+0.42
+],
+"pr": [
+0.55
+]
+}
